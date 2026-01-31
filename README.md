@@ -58,13 +58,13 @@ python 04_Model_Training/predict_demo.py
 ## 🛠️ 环境依赖 (Requirements)
 * **Python 3.9+** 
 
-* PyTorch (GPU版本)
+* **PyTorch (GPU版本)**
 
-* OpenCV, NumPy, Matplotlib
+* **OpenCV, NumPy, Matplotlib**
 
-* Segmentation Models Pytorch (SMP)
+* **Segmentation Models Pytorch (SMP)**
 
-* Albumentations
+* **Albumentations**
 
 安装命令：
 ```bash
